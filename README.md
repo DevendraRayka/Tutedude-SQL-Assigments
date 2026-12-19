@@ -12,3 +12,8 @@ SQL practice assignments from my Tutedude data analytics course (completed Novem
 
 ## Tools used
 SQL Server (T-SQL)
+
+## Certificate
+Completed the Tutedude Data Analytics course on 5 November 2026 (Certificate ID: TD-DEVE-DA-1143). Certificate file: certificate_TD-DEVE-DA-1143.pdf
+
+
